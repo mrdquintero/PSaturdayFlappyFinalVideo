@@ -11,6 +11,8 @@ public class GameControl : MonoBehaviour
 
     public static GameControl instance;
 
+    public float scrollSpeed = -1.5f;
+
     //Awake is called before the start function
     void Awake()
     {
