@@ -455,6 +455,7 @@ MonoBehaviour:
   gameOverText: {fileID: 1335273236}
   gameOver: 0
   scrollSpeed: -1.5
+  scoreText: {fileID: 1788454695}
 --- !u!4 &165950169
 Transform:
   m_ObjectHideFlags: 0
