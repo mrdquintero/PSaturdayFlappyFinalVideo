@@ -18,7 +18,7 @@ public class RepeatingBackground : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(transform.position.x < -groundHorizontallength)
+        if(transform.position.x < -groundHorizontallength )
         {
             RepositionBackground();
         }
